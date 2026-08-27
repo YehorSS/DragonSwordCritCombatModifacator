@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DragonSword — Crit &amp; Combat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Crit &amp; Combat</h1>
+    <p>DragonSword: Awakening</p>
+  </div>
+  <div id="status" class="status"></div>
+</header>
+
+<main>
+  <section id="banner" class="banner hidden"></section>
+
+  <section class="master">
+    <div class="master-text">
+      <h2>Всё сразу</h2>
+      <p>Двигает каждый ползунок на странице.</p>
+    </div>
+    <div id="master-slider"></div>
+  </section>
+
+  <div id="groups"></div>
+</main>
+
+<footer>
+  <div class="review">
+    <h2>Что изменится</h2>
+    <div id="review"></div>
+  </div>
+  <div class="actions">
+    <button id="build" class="primary">Собрать и установить</button>
+    <button id="reset">Сброс до заводских</button>
+    <button id="uninstall" class="ghost">Удалить мод</button>
+    <button id="quit" class="ghost">Выход</button>
+  </div>
+</footer>
+
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
